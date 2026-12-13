@@ -54,4 +54,4 @@ async function getSubscriptionById(req, res, next) {
     next(error);
   }
 }
-module.exports = { createCheckout, getMySubscriptions };
+module.exports = { createCheckout, getMySubscriptions, getSubscriptionById };
